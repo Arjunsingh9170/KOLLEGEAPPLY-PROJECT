@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Excellence University - Shaping Future Leaders</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="landing-page">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">Global Excellence University</div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#fees">Fees</a></li>
+                        <li><a href="#placements">Placements</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#apply">Apply Now</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Global Excellence University</h1>
+                <p>Shaping Future Leaders Through Innovation & Excellence</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="openFeesModal()">Check Course-wise Fees</button>
+                    <button class="btn btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+                    <a href="#apply" class="btn btn-outline">Apply Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overview Section -->
+        <section id="overview" class="section overview">
+            <h2 class="section-title">University Overview</h2>
+            <div class="overview-content">
+                <div class="overview-card">
+                    <h3>About Us</h3>
+                    <p>Global Excellence University is a leading educational institution committed to academic excellence and holistic development. Since 2008, we have been transforming lives through quality education.</p>
+                </div>
+                <div class="overview-card">
+                    <h3>Our Vision</h3>
+                    <p>To be a globally recognized university that produces industry-ready professionals and thought leaders who contribute meaningfully to society and the global economy.</p>
+                </div>
+                <div class="overview-card">
+                    <h3>Why Choose Us</h3>
+                    <p>International collaborations, world-class faculty, modern infrastructure, and a strong industry network ensure our students are well-prepared for successful careers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="section courses">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="courses-grid" id="coursesGrid">
+                <!-- Courses will be loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Fees Section -->
+        <section id="fees" class="section fees">
+            <h2 class="section-title">Fee Structure</h2>
+            <div class="fees-content">
+                <p>We offer competitive and transparent fee structures for all our programs.</p>
+                <div class="fees-highlight">Starting from ₹2,30,000 per year</div>
+                <p>Click below to view detailed course-wise fees</p>
+                <button class="btn btn-primary" onclick="openFeesModal()">Check Course-wise Fees</button>
+            </div>
+        </section>
+
+        <!-- Placements Section -->
+        <section id="placements" class="section placements">
+            <h2 class="section-title">Placements & Career</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">97%</div>
+                    <div class="stat-label">Placement Rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">₹15 LPA</div>
+                    <div class="stat-label">Average Package</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">₹52 LPA</div>
+                    <div class="stat-label">Highest Package</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">250+</div>
+                    <div class="stat-label">Recruiting Companies</div>
+                </div>
+            </div>
+            <h3 style="text-align: center; margin: 2rem 0 1rem; color: var(--text-dark);">Top Recruiters</h3>
+            <div class="companies">
+                <div class="company-tag">Apple</div>
+                <div class="company-tag">Microsoft</div>
+                <div class="company-tag">Google</div>
+                <div class="company-tag">Amazon</div>
+                <div class="company-tag">Oracle</div>
+                <div class="company-tag">Adobe</div>
+                <div class="company-tag">Goldman Sachs</div>
+                <div class="company-tag">JP Morgan</div>
+                <div class="company-tag">Morgan Stanley</div>
+                <div class="company-tag">Deloitte</div>
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities" class="section facilities">
+            <h2 class="section-title">Campus Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">🏛️</div>
+                    <h3>Smart Classrooms</h3>
+                    <p>Technology-enabled learning spaces with interactive boards</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🔬</div>
+                    <h3>Research Labs</h3>
+                    <p>Advanced research facilities for innovation</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">📚</div>
+                    <h3>Central Library</h3>
+                    <p>World-class library with digital resources</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏋️</div>
+                    <h3>Sports Arena</h3>
+                    <p>Olympic-standard sports facilities</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🍽️</div>
+                    <h3>Food Court</h3>
+                    <p>Multi-cuisine dining options</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏠</div>
+                    <h3>Residential Campus</h3>
+                    <p>Premium hostel facilities with all amenities</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lead Form Section -->
+        <section id="apply" class="lead-form-section">
+            <div class="form-container">
+                <h2 class="form-title">Apply Now</h2>
+                <div id="formMessage" class="message"></div>
+                <form id="leadForm" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                        <span class="error">Please enter your full name</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error">Please enter a valid email address</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number (10-digit, India) *</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                        <span class="error">Please enter a valid 10-digit phone number</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="state">State *</label>
+                        <select id="state" name="state" required>
+                            <option value="">Select State</option>
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                            <option value="Assam">Assam</option>
+                            <option value="Bihar">Bihar</option>
+                            <option value="Chhattisgarh">Chhattisgarh</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Haryana">Haryana</option>
+                            <option value="Himachal Pradesh">Himachal Pradesh</option>
+                            <option value="Jharkhand">Jharkhand</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Manipur">Manipur</option>
+                            <option value="Meghalaya">Meghalaya</option>
+                            <option value="Mizoram">Mizoram</option>
+                            <option value="Nagaland">Nagaland</option>
+                            <option value="Odisha">Odisha</option>
+                            <option value="Punjab">Punjab</option>
+                            <option value="Rajasthan">Rajasthan</option>
+                            <option value="Sikkim">Sikkim</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Tripura">Tripura</option>
+                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                            <option value="Uttarakhand">Uttarakhand</option>
+                            <option value="West Bengal">West Bengal</option>
+                            <option value="Delhi">Delhi</option>
+                        </select>
+                        <span class="error">Please select your state</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="course">Course Interested *</label>
+                        <select id="course" name="course" required>
+                            <option value="">Select Course</option>
+                            <!-- Will be populated dynamically -->
+                        </select>
+                        <span class="error">Please select a course</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="intakeYear">Intake Year *</label>
+                        <select id="intakeYear" name="intakeYear" required>
+                            <option value="">Select Intake Year</option>
+                            <option value="2024">2024</option>
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                        </select>
+                        <span class="error">Please select intake year</span>
+                    </div>
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">I consent to receive communications from Global Excellence University *</label>
+                        </div>
+                        <span class="error">Please provide consent to proceed</span>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submitBtn">Submit Application</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Global Excellence University. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Fees Modal -->
+    <div id="feesModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Course-wise Fees</h2>
+                <button class="close-btn" onclick="closeFeesModal()">&times;</button>
+            </div>
+            <div id="feesContent">
+                <!-- Fees will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCourses('university2');
+            loadFees('university2');
+        });
+    </script>
+</body>
+</html>
+

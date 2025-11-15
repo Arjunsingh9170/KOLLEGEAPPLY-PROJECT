@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KolegeApply - University Landing Pages</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="landing-page">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">KolegeApply</div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#university1">TechVista</a></li>
+                        <li><a href="#university2">Global Excellence</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to KolegeApply</h1>
+                <p>Explore Top Private Universities in India</p>
+                <div class="cta-buttons">
+                    <a href="#university1" class="btn btn-primary">View Universities</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- University 1 Section -->
+        <div id="university1" class="university-section">
+            <!-- University 1 Content -->
+            <section class="hero" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);">
+                <div class="hero-content">
+                    <h1>TechVista University</h1>
+                    <p>Excellence in Technology & Engineering Education</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="openFeesModal('university1')">Check Course-wise Fees</button>
+                        <button class="btn btn-secondary" onclick="downloadBrochure('university1')">Download Brochure</button>
+                        <a href="#apply1" class="btn btn-outline">Apply Now</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Overview Section -->
+            <section class="section overview">
+                <h2 class="section-title">University Overview</h2>
+                <div class="overview-content">
+                    <div class="overview-card">
+                        <h3>About Us</h3>
+                        <p>TechVista University is a premier institution dedicated to providing world-class education in technology and engineering. Established in 2010, we have been at the forefront of innovation and academic excellence.</p>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Our Mission</h3>
+                        <p>To nurture future leaders and innovators through quality education, cutting-edge research, and industry partnerships that prepare students for global challenges.</p>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Why Choose Us</h3>
+                        <p>State-of-the-art infrastructure, experienced faculty, industry-aligned curriculum, and excellent placement opportunities make TechVista the ideal choice for your higher education journey.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Courses Section -->
+            <section class="section courses">
+                <h2 class="section-title">Our Courses</h2>
+                <div class="courses-grid" id="coursesGrid1">
+                    <!-- Courses will be loaded dynamically -->
+                </div>
+            </section>
+
+            <!-- Fees Section -->
+            <section class="section fees">
+                <h2 class="section-title">Fee Structure</h2>
+                <div class="fees-content">
+                    <p>We offer competitive and transparent fee structures for all our programs.</p>
+                    <div class="fees-highlight">Starting from ₹1,80,000 per year</div>
+                    <p>Click below to view detailed course-wise fees</p>
+                    <button class="btn btn-primary" onclick="openFeesModal('university1')">Check Course-wise Fees</button>
+                </div>
+            </section>
+
+            <!-- Placements Section -->
+            <section class="section placements">
+                <h2 class="section-title">Placements & Career</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Placement Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">₹12 LPA</div>
+                        <div class="stat-label">Average Package</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">₹45 LPA</div>
+                        <div class="stat-label">Highest Package</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Recruiting Companies</div>
+                    </div>
+                </div>
+                <h3 style="text-align: center; margin: 2rem 0 1rem; color: var(--text-dark);">Top Recruiters</h3>
+                <div class="companies">
+                    <div class="company-tag">Microsoft</div>
+                    <div class="company-tag">Google</div>
+                    <div class="company-tag">Amazon</div>
+                    <div class="company-tag">TCS</div>
+                    <div class="company-tag">Infosys</div>
+                    <div class="company-tag">Wipro</div>
+                    <div class="company-tag">Accenture</div>
+                    <div class="company-tag">IBM</div>
+                    <div class="company-tag">Cognizant</div>
+                    <div class="company-tag">Dell</div>
+                </div>
+            </section>
+
+            <!-- Facilities Section -->
+            <section class="section facilities">
+                <h2 class="section-title">Campus Facilities</h2>
+                <div class="facilities-grid">
+                    <div class="facility-card">
+                        <div class="facility-icon">🏛️</div>
+                        <h3>Modern Classrooms</h3>
+                        <p>Smart classrooms with advanced audio-visual equipment</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🔬</div>
+                        <h3>Advanced Labs</h3>
+                        <p>Well-equipped laboratories for practical learning</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">📚</div>
+                        <h3>Digital Library</h3>
+                        <p>Extensive collection of books and online resources</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🏋️</div>
+                        <h3>Sports Complex</h3>
+                        <p>State-of-the-art sports facilities and gymnasium</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🍽️</div>
+                        <h3>Cafeteria</h3>
+                        <p>Multi-cuisine food court with healthy options</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🏠</div>
+                        <h3>Hostel Facilities</h3>
+                        <p>Comfortable accommodation with modern amenities</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lead Form Section -->
+            <section id="apply1" class="lead-form-section">
+                <div class="form-container">
+                    <h2 class="form-title">Apply to TechVista University</h2>
+                    <div id="formMessage1" class="message"></div>
+                    <form id="leadForm1" onsubmit="submitForm(event, 'university1', 'formMessage1')">
+                        <div class="form-group">
+                            <label for="fullName1">Full Name *</label>
+                            <input type="text" id="fullName1" name="fullName" required>
+                            <span class="error">Please enter your full name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email1">Email *</label>
+                            <input type="email" id="email1" name="email" required>
+                            <span class="error">Please enter a valid email address</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone1">Phone Number (10-digit, India) *</label>
+                            <input type="tel" id="phone1" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                            <span class="error">Please enter a valid 10-digit phone number</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="state1">State *</label>
+                            <select id="state1" name="state" required>
+                                <option value="">Select State</option>
+                                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                                <option value="Assam">Assam</option>
+                                <option value="Bihar">Bihar</option>
+                                <option value="Chhattisgarh">Chhattisgarh</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Gujarat">Gujarat</option>
+                                <option value="Haryana">Haryana</option>
+                                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                                <option value="Jharkhand">Jharkhand</option>
+                                <option value="Karnataka">Karnataka</option>
+                                <option value="Kerala">Kerala</option>
+                                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                <option value="Maharashtra">Maharashtra</option>
+                                <option value="Manipur">Manipur</option>
+                                <option value="Meghalaya">Meghalaya</option>
+                                <option value="Mizoram">Mizoram</option>
+                                <option value="Nagaland">Nagaland</option>
+                                <option value="Odisha">Odisha</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="Rajasthan">Rajasthan</option>
+                                <option value="Sikkim">Sikkim</option>
+                                <option value="Tamil Nadu">Tamil Nadu</option>
+                                <option value="Telangana">Telangana</option>
+                                <option value="Tripura">Tripura</option>
+                                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                <option value="Uttarakhand">Uttarakhand</option>
+                                <option value="West Bengal">West Bengal</option>
+                                <option value="Delhi">Delhi</option>
+                            </select>
+                            <span class="error">Please select your state</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="course1">Course Interested *</label>
+                            <select id="course1" name="course" required>
+                                <option value="">Select Course</option>
+                            </select>
+                            <span class="error">Please select a course</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="intakeYear1">Intake Year *</label>
+                            <select id="intakeYear1" name="intakeYear" required>
+                                <option value="">Select Intake Year</option>
+                                <option value="2024">2024</option>
+                                <option value="2025">2025</option>
+                                <option value="2026">2026</option>
+                            </select>
+                            <span class="error">Please select intake year</span>
+                        </div>
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="consent1" name="consent" required>
+                                <label for="consent1">I consent to receive communications from TechVista University *</label>
+                            </div>
+                            <span class="error">Please provide consent to proceed</span>
+                        </div>
+                        <button type="submit" class="submit-btn" id="submitBtn1">Submit Application</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+
+        <!-- University 2 Section -->
+        <div id="university2" class="university-section">
+            <!-- University 2 Content -->
+            <section class="hero" style="background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);">
+                <div class="hero-content">
+                    <h1>Global Excellence University</h1>
+                    <p>Shaping Future Leaders Through Innovation & Excellence</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="openFeesModal('university2')">Check Course-wise Fees</button>
+                        <button class="btn btn-secondary" onclick="downloadBrochure('university2')">Download Brochure</button>
+                        <a href="#apply2" class="btn btn-outline">Apply Now</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Overview Section -->
+            <section class="section overview">
+                <h2 class="section-title">University Overview</h2>
+                <div class="overview-content">
+                    <div class="overview-card">
+                        <h3>About Us</h3>
+                        <p>Global Excellence University is a leading educational institution committed to academic excellence and holistic development. Since 2008, we have been transforming lives through quality education.</p>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Our Vision</h3>
+                        <p>To be a globally recognized university that produces industry-ready professionals and thought leaders who contribute meaningfully to society and the global economy.</p>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Why Choose Us</h3>
+                        <p>International collaborations, world-class faculty, modern infrastructure, and a strong industry network ensure our students are well-prepared for successful careers.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Courses Section -->
+            <section class="section courses">
+                <h2 class="section-title">Our Courses</h2>
+                <div class="courses-grid" id="coursesGrid2">
+                    <!-- Courses will be loaded dynamically -->
+                </div>
+            </section>
+
+            <!-- Fees Section -->
+            <section class="section fees">
+                <h2 class="section-title">Fee Structure</h2>
+                <div class="fees-content">
+                    <p>We offer competitive and transparent fee structures for all our programs.</p>
+                    <div class="fees-highlight">Starting from ₹2,30,000 per year</div>
+                    <p>Click below to view detailed course-wise fees</p>
+                    <button class="btn btn-primary" onclick="openFeesModal('university2')">Check Course-wise Fees</button>
+                </div>
+            </section>
+
+            <!-- Placements Section -->
+            <section class="section placements">
+                <h2 class="section-title">Placements & Career</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">97%</div>
+                        <div class="stat-label">Placement Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">₹15 LPA</div>
+                        <div class="stat-label">Average Package</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">₹52 LPA</div>
+                        <div class="stat-label">Highest Package</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">250+</div>
+                        <div class="stat-label">Recruiting Companies</div>
+                    </div>
+                </div>
+                <h3 style="text-align: center; margin: 2rem 0 1rem; color: var(--text-dark);">Top Recruiters</h3>
+                <div class="companies">
+                    <div class="company-tag">Apple</div>
+                    <div class="company-tag">Microsoft</div>
+                    <div class="company-tag">Google</div>
+                    <div class="company-tag">Amazon</div>
+                    <div class="company-tag">Oracle</div>
+                    <div class="company-tag">Adobe</div>
+                    <div class="company-tag">Goldman Sachs</div>
+                    <div class="company-tag">JP Morgan</div>
+                    <div class="company-tag">Morgan Stanley</div>
+                    <div class="company-tag">Deloitte</div>
+                </div>
+            </section>
+
+            <!-- Facilities Section -->
+            <section class="section facilities">
+                <h2 class="section-title">Campus Facilities</h2>
+                <div class="facilities-grid">
+                    <div class="facility-card">
+                        <div class="facility-icon">🏛️</div>
+                        <h3>Smart Classrooms</h3>
+                        <p>Technology-enabled learning spaces with interactive boards</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🔬</div>
+                        <h3>Research Labs</h3>
+                        <p>Advanced research facilities for innovation</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">📚</div>
+                        <h3>Central Library</h3>
+                        <p>World-class library with digital resources</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🏋️</div>
+                        <h3>Sports Arena</h3>
+                        <p>Olympic-standard sports facilities</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🍽️</div>
+                        <h3>Food Court</h3>
+                        <p>Multi-cuisine dining options</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon">🏠</div>
+                        <h3>Residential Campus</h3>
+                        <p>Premium hostel facilities with all amenities</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lead Form Section -->
+            <section id="apply2" class="lead-form-section">
+                <div class="form-container">
+                    <h2 class="form-title">Apply to Global Excellence University</h2>
+                    <div id="formMessage2" class="message"></div>
+                    <form id="leadForm2" onsubmit="submitForm(event, 'university2', 'formMessage2')">
+                        <div class="form-group">
+                            <label for="fullName2">Full Name *</label>
+                            <input type="text" id="fullName2" name="fullName" required>
+                            <span class="error">Please enter your full name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email2">Email *</label>
+                            <input type="email" id="email2" name="email" required>
+                            <span class="error">Please enter a valid email address</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone2">Phone Number (10-digit, India) *</label>
+                            <input type="tel" id="phone2" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                            <span class="error">Please enter a valid 10-digit phone number</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="state2">State *</label>
+                            <select id="state2" name="state" required>
+                                <option value="">Select State</option>
+                                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                                <option value="Assam">Assam</option>
+                                <option value="Bihar">Bihar</option>
+                                <option value="Chhattisgarh">Chhattisgarh</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Gujarat">Gujarat</option>
+                                <option value="Haryana">Haryana</option>
+                                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                                <option value="Jharkhand">Jharkhand</option>
+                                <option value="Karnataka">Karnataka</option>
+                                <option value="Kerala">Kerala</option>
+                                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                <option value="Maharashtra">Maharashtra</option>
+                                <option value="Manipur">Manipur</option>
+                                <option value="Meghalaya">Meghalaya</option>
+                                <option value="Mizoram">Mizoram</option>
+                                <option value="Nagaland">Nagaland</option>
+                                <option value="Odisha">Odisha</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="Rajasthan">Rajasthan</option>
+                                <option value="Sikkim">Sikkim</option>
+                                <option value="Tamil Nadu">Tamil Nadu</option>
+                                <option value="Telangana">Telangana</option>
+                                <option value="Tripura">Tripura</option>
+                                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                <option value="Uttarakhand">Uttarakhand</option>
+                                <option value="West Bengal">West Bengal</option>
+                                <option value="Delhi">Delhi</option>
+                            </select>
+                            <span class="error">Please select your state</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="course2">Course Interested *</label>
+                            <select id="course2" name="course" required>
+                                <option value="">Select Course</option>
+                            </select>
+                            <span class="error">Please select a course</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="intakeYear2">Intake Year *</label>
+                            <select id="intakeYear2" name="intakeYear" required>
+                                <option value="">Select Intake Year</option>
+                                <option value="2024">2024</option>
+                                <option value="2025">2025</option>
+                                <option value="2026">2026</option>
+                            </select>
+                            <span class="error">Please select intake year</span>
+                        </div>
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="consent2" name="consent" required>
+                                <label for="consent2">I consent to receive communications from Global Excellence University *</label>
+                            </div>
+                            <span class="error">Please provide consent to proceed</span>
+                        </div>
+                        <button type="submit" class="submit-btn" id="submitBtn2">Submit Application</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 KolegeApply. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Fees Modal -->
+    <div id="feesModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Course-wise Fees</h2>
+                <button class="close-btn" onclick="closeFeesModal()">&times;</button>
+            </div>
+            <div id="feesContent">
+                <!-- Fees will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCourses('university1', 'coursesGrid1', 'course1');
+            loadCourses('university2', 'coursesGrid2', 'course2');
+            loadFees('university1');
+            loadFees('university2');
+        });
+    </script>
+</body>
+</html>
